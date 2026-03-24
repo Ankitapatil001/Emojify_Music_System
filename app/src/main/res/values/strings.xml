@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EmojifyMusicSystem</string>
+    <string name="welcome_text">Welcome to EmojifyMusic</string>
+    <string name="login">Login</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="sign_up_prompt">Don\'t have an account? Sign up</string>
+    
+    <!-- Signup Screen -->
+    <string name="create_account">Create Account</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="login_prompt">Already have an account? Login</string>
+    <string name="start_emotion_detection">Start Emotion Detection</string>
+</resources> 
